@@ -45,7 +45,7 @@ for the first step.
 ## 4. Try it on the PC (optional, two minutes)
 
 Open **C:\vpw\VPW64DeluxeBuildKit\dist\VPW64Deluxe-Windows** and double-click **VPW64Deluxe.exe**.
-The launcher opens. Click **Load ROM**, pick your VPW64 Deluxe `.z64` file, then **Start Game**. You should
+The launcher opens. Click **Browse for ROM**, pick your VPW64 Deluxe `.z64` file, then **PLAY**. You should
 reach the title screen within about 30 seconds. Press **Esc** for this port's menu, close it from there.
 
 ## 5. Send the zip to the Mac
